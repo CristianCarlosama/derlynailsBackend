@@ -22,6 +22,7 @@ class ProfileController extends Controller
             'phone' => 'nullable|string|max:20',
             'address' => 'nullable|string|max:255',
             'password' => 'nullable|string|min:8|confirmed',
+            'picture' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
         ]);
 
         $user->name = $request->name;
@@ -29,10 +30,19 @@ class ProfileController extends Controller
         $user->address = $request->address;
 
         if ($request->filled('password')) {
-            $user->password = bcrypt($request->password);
+        $user->password = bcrypt($request->password);
+        }
+
+        if ($request->hasFile('picture')) {
+            $file = $request->file('picture');
+            $filename = time() . '_' . $file->getClientOriginalName();
+            $file->move(public_path('uploads'), $filename);
+            $user->picture = 'uploads/' . $filename;
         }
 
         $user->save();
+
+        session(['cliente_picture' => $user->picture]);
 
         return redirect()->route('profile.edit')->with('success', 'Perfil actualizado correctamente.');
     }

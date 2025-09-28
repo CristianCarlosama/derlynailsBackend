@@ -31,7 +31,9 @@
         </aside>
 
         <section class="form-wrapper">
-            <form class="cont-form" method="POST" action="{{ route('signUp.post') }}">
+            <form class="cont-form" method="POST" 
+                action="{{ route('signUp.post') }}"
+                enctype="multipart/form-data">
             @csrf
                 <h2 class="tituloForm">SIGN UP</h2>
                 <div class="group-form">
@@ -44,7 +46,7 @@
                         <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
                     </div>
                 
-                    <div style="grid-column: span 2;">
+                    <div>
                         <label for="email">Email:</label>
                         <input type="email" id="email" name="email" placeholder="Enter your email" required>
                     </div>
@@ -67,6 +69,11 @@
                     <div>
                         <label for="address">Address:</label>
                         <input type="text" id="address" name="address" placeholder="Enter your address">
+                    </div>
+
+                    <div>
+                        <label for="picture">Profile Picture:</label>
+                        <input type="file" id="picture" name="picture">
                     </div>
 
                     <div class="btn-submit">

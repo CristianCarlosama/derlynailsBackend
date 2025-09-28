@@ -17,6 +17,7 @@ class Cliente extends Authenticatable
         'email',
         'address',
         'password',
+        'picture', // Add this line for the profile picture
         // 'birthdate', // Uncomment if you add a birthdate field
     ];
 

@@ -25,6 +25,7 @@ class AuthController extends Controller
             'email' => 'nullable|email|max:155|unique:clientes,email',
             'address' => 'nullable|string|max:155',
             'password' => 'required|string|min:5|confirmed',
+            'picture' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
         ]);
 
         // Create a new user instance and save it to the database.
@@ -36,6 +37,15 @@ class AuthController extends Controller
         $cliente->address = $request->address;
         // Hash the password before saving it.
         $cliente->password = Hash::make($request->password); 
+        
+        // Handle profile picture upload if provided.
+        if ($request->hasFile('picture')) {
+            $file = $request->file('picture');
+            $filename = time() . '_' . $file->getClientOriginalName();
+            $file->move(public_path('uploads'), $filename);
+            $cliente->picture = 'uploads/' . $filename;
+        }
+
         $cliente->save();
 
         return redirect('/signIn')->with('success', 'Registration successful! Please log in.');
@@ -62,6 +72,7 @@ class AuthController extends Controller
             Auth::login($cliente);
             $request->session()->put('cliente_id', $cliente->id);
             $request->session()->put('cliente_name', $cliente->name);
+            $request->session()->put('cliente_picture', $cliente->picture);
 
             return redirect('/')->with('success', 'Welcome back!');
         }

@@ -65,6 +65,12 @@
     margin-bottom: 12px;
 }
 
+.group-form input[type="file"] {
+    width: 100%;       /* que ocupe el ancho de su columna */
+    max-width: 100%;   /* evitar que se salga del div */
+    box-sizing: border-box;
+}
+
 .btn-submit {
     grid-column: span 2; 
 }

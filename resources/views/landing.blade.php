@@ -57,10 +57,11 @@
             
                     <section class="main-texto">
                         @if(session('cliente_name'))
+
                             <div class="avatar-dropdown">
-                                <img src="{{ asset('img/avatar.png') }}" alt="Avatar">
+                                <img src="{{ session('cliente_picture') ? asset(session('cliente_picture')) : asset('img/default-avatar.png') }}" alt="Avatar" width="100">
+
                                 <h3>¡Hi, {{ session('cliente_name') }}!</h3>
-                                <!-- <p></p> -->
 
                                 <div class="dropdown-menu" id="dropdownMenu">
                                     <a href="{{ route('profile.edit') }}"> View profile</a>

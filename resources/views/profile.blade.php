@@ -21,7 +21,8 @@
 <body id="vanta-bg">
 
     <section class="form-wrapper">
-        <form  class="cont-form" action="{{ route('profile.update') }}" method="POST">
+        <form  class="cont-form" action="{{ route('profile.update') }}"
+            method="POST" enctype="multipart/form-data">
             @csrf
             @method('PUT')
 
@@ -37,7 +38,7 @@
                     <input type="text" id="lastname" name="lastname" value="{{ old('lastname', $user->lastname ?? '') }}">
                 </div>
 
-                <div style="grid-column: span 2;">
+                <div>
                     <label for="email">Email:</label>
                     <input type="email" id="email" name="email" value="{{ old('email', $user->email ?? '') }}">
                 </div>
@@ -60,6 +61,18 @@
                 <div>
                     <label for="password_confirmation">Confirm Password:</label>
                     <input type="password" id="password_confirmation" name="password_confirmation">
+                </div>
+
+                <div>
+                    <label for="picture">Profile Picture:</label>
+                    <div class="current-picture">
+                        <!-- @if(!empty($user->picture))
+                            <img src="{{ asset($user->picture) }}" alt="Current Avatar" width="100" height="100">
+                        @else
+                            <img src="{{ asset('img/default-avatar.png') }}" width="100" height="100">
+                        @endif -->
+                    </div>
+                    <input type="file" id="picture" name="picture">
                 </div>
 
                 <div class="btn-submit">
