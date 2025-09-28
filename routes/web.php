@@ -1,0 +1,26 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ProfileController;
+
+Route::get('/', function () {
+    return view('landing');
+});
+
+// Route to show the sign-up page
+Route::get('/signUp', [AuthController::class, 'showSignUp'])->name('signUp');
+Route::post('/signUp', [AuthController::class, 'signUp'])->name('signUp.post');
+
+// Route to show the sign-in page
+Route::get('/signIn', [AuthController::class, 'showSignIn'])->name('login');    
+Route::post('/signIn', [AuthController::class, 'signIn'])->name('signIn.post');
+
+// Route to handle user logout
+Route::post('/signOut', [AuthController::class, 'signOut'])->name('signOut');
+
+// Route to handle profile updates
+Route::middleware(['auth'])->group(function () {
+    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
+    Route::put('/profile/update', [ProfileController::class, 'update'])->name('profile.update');
+});

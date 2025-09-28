@@ -1,0 +1,30 @@
+.more-info {
+    background: url('/img/fondoMain.png') center center no-repeat;
+    background-size: cover;
+    color: goldenrod;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.info-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.info-cards .card {
+    background: #111;
+    border: 2px solid goldenrod;
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 0 10px goldenrod;
+}
+
+.info-cards .card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}

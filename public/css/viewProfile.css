@@ -1,0 +1,109 @@
+.form-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 100vh;
+    background: transparent; 
+    position: relative; 
+    z-index: 1;
+    min-width: 450px;
+}
+
+.cont-form {
+    background: radial-gradient(circle, #1a1919, #090909e5 );
+    border: solid 2px goldenrod;
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+    max-height: 95%;
+    border-radius: 40px;
+    box-shadow: 0 3px 3px goldenrod, 0 8px 8px goldenrod;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 35px;
+    margin-right: 80px;
+}
+
+.cont-form:hover {
+    transform: scale(0.98);
+    box-shadow: 0 5px 5px goldenrod, 0 15px 15px goldenrod;
+}
+
+.tituloForm {
+    font-size: 3rem;
+    color: goldenrod;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.group-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 8px 10px;
+    width: 100%;
+}
+
+.group-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.group-form label {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color:goldenrod;
+}
+
+.group-form input {
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid goldenrod;
+    margin-bottom: 12px;
+}
+
+.btn-submit {
+    grid-column: span 2; 
+}
+
+.btn-submit button {
+    margin-top: 10px;
+    font-weight: bold;
+    background-color: transparent;
+    color: goldenrod;
+    border: 2px solid goldenrod;
+    border-radius: 10px;
+    box-shadow: 0 0 3px goldenrod;
+    font-size: 22px;
+    text-align: center;
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 4px goldenrod;
+}
+
+.btn-submit button:hover {
+    transform: scale(1.05);
+    color: black;
+    background-color: goldenrod;
+    box-shadow: 0 0 10px goldenrod;
+}
+
+.btn-submit a {
+    font-size: 1.1rem;
+    color: goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.btn-submit a:hover {
+    transform: scale(1.05);
+    text-decoration: underline;
+}
