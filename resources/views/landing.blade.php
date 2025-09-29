@@ -19,7 +19,7 @@
             <aside class="sidebar">
                 <!-- LOGO + NOMBRE -->
                 <nav class="sidebarHeader">
-                    <img src="{{ asset('img/uñas2.png') }}" alt="DerlyNails Logo">
+                    <img src="{{ asset('img/acrilicas.png') }}" alt="DerlyNails Logo">
                     <h2 id="titulo-curvo">DerlyNails</h2>
                 </nav>
 

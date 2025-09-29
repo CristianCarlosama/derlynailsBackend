@@ -136,6 +136,13 @@ h2 {
     width: 100%;       /* que ocupe el ancho de su columna */
     max-width: 100%;   /* evitar que se salga del div */
     box-sizing: border-box;
+    padding: 5px;      /* espacio interno */
+    font-size: 1rem;   /* tamaño de fuente */
+    border-radius: 8px;/* bordes redondeados */
+    border: 2px solid goldenrod; /* borde */
+    background-color: transparent; /* fondo transparente */
+    color: goldenrod;  /* color del texto */
+    cursor: pointer;   /* cursor de puntero */
 }
 
 .btn-submit {

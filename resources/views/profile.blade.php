@@ -15,7 +15,7 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="{{ asset('css/signUP.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/viewProfile.css') }}">
 </head>
 
 <body id="vanta-bg">
@@ -27,6 +27,20 @@
             @method('PUT')
 
             <h2 class="tituloForm">EDIT PROFILE</h2>
+
+            <div class="profile-picture-container">
+                <div class="current-picture">
+                    @if(!empty($user->picture))
+                        <img src="{{ asset($user->picture) }}" alt="Current Avatar">
+                    @else
+                        <img src="{{ asset('img/default-avatar.png') }}" alt="Default Avatar">
+                    @endif
+                </div>
+
+                <label for="picture" class="upload-btn">Subir nueva foto</label>
+                <input type="file" id="picture" name="picture" accept="image/*">
+            </div>
+
             <div class="group-form">
                 <div>
                     <label for="name">Name:</label>
@@ -38,7 +52,7 @@
                     <input type="text" id="lastname" name="lastname" value="{{ old('lastname', $user->lastname ?? '') }}">
                 </div>
 
-                <div>
+                <div style="grid-column: span 2;">
                     <label for="email">Email:</label>
                     <input type="email" id="email" name="email" value="{{ old('email', $user->email ?? '') }}">
                 </div>
@@ -61,18 +75,6 @@
                 <div>
                     <label for="password_confirmation">Confirm Password:</label>
                     <input type="password" id="password_confirmation" name="password_confirmation">
-                </div>
-
-                <div>
-                    <label for="picture">Profile Picture:</label>
-                    <div class="current-picture">
-                        <!-- @if(!empty($user->picture))
-                            <img src="{{ asset($user->picture) }}" alt="Current Avatar" width="100" height="100">
-                        @else
-                            <img src="{{ asset('img/default-avatar.png') }}" width="100" height="100">
-                        @endif -->
-                    </div>
-                    <input type="file" id="picture" name="picture">
                 </div>
 
                 <div class="btn-submit">

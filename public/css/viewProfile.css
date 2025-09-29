@@ -1,3 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden; 
+}
+
 .form-wrapper {
     display: flex;
     justify-content: flex-end;
@@ -23,7 +36,7 @@
     justify-content: center;
     align-items: center;
     padding: 30px;
-    gap: 35px;
+    gap: 25px;
     margin-right: 80px;
 }
 
@@ -33,10 +46,10 @@
 }
 
 .tituloForm {
-    font-size: 3rem;
+    font-size: 2rem;
     color: goldenrod;
     text-align: center;
-    margin-bottom: 15px;
+    margin-bottom: 0px;
 }
 
 .group-form {
@@ -49,7 +62,7 @@
 .group-form div {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 4px;
 }
 
 .group-form label {
@@ -62,13 +75,53 @@
     padding: 8px;
     border-radius: 8px;
     border: 2px solid goldenrod;
-    margin-bottom: 12px;
+    margin-bottom: 4px;
 }
 
-.group-form input[type="file"] {
-    width: 100%;       /* que ocupe el ancho de su columna */
-    max-width: 100%;   /* evitar que se salga del div */
-    box-sizing: border-box;
+.profile-picture-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 0px;
+}
+
+.profile-picture-container img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid goldenrod;
+    box-shadow: 0 0 10px goldenrod;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-picture-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px goldenrod, 0 0 25px goldenrod;
+}
+
+.profile-picture-container .upload-btn {
+    font-weight: bold;
+    color: goldenrod;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 2px solid goldenrod;
+    border-radius: 10px;
+    padding: 3px 10px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.profile-picture-container .upload-btn:hover {
+    background-color: goldenrod;
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px goldenrod;
+}
+
+.profile-picture-container input[type="file"] {
+    display: none; /* se oculta el input real */
 }
 
 .btn-submit {

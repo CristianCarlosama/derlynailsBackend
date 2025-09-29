@@ -1,21 +1,66 @@
-<div id="more-info" class="more-info">
-    <h2>Más sobre DerlyNails</h2>
-    <p>Acá encontrarás fotos, descripciones de servicios y el perfil de la empresaria.</p>
-
-    <div class="galeria">
-        <div class="foto-item">
-            <img src="{{ asset('img/servicio1.jpg') }}" alt="Diseño de uñas 1">
-            <p>Diseño en tendencia con tonos nude y dorado.</p>
-        </div>
-        <div class="foto-item">
-            <img src="{{ asset('img/servicio2.jpg') }}" alt="Diseño de uñas 2">
-            <p>Manicure clásico con acabado profesional.</p>
-        </div>
+<section class="banner-info" id="more-info">
+    <div class="banner-img">
+        <img src="{{ asset('img/derly1.png') }}" alt="Foto de Derly"/>
     </div>
-
-    <div class="perfil">
-        <h3>Sobre la Empresaria</h3>
-        <img src="{{ asset('img/empresaria.jpg') }}" alt="Foto Empresaria" style="width:120px; border-radius:50%;">
-        <p>Derly Terry, especialista en Nail Art con más de 5 años de experiencia en el sector de belleza.</p>
+    <div class="banner-text">
+        <h2><span>DERLY</span> <span>NAILS</span></h2>
+        <h3>THE COLORS</h3>
+        <p>We are a nail salon that offers a wide variety of services to make your nails look beautiful and healthy. Our team of professionals is dedicated to providing you with the best experience possible.</p>
+        <p>We use only high-quality products and the latest techniques to ensure that your nails look their best. Whether you're looking for a classic manicure or a trendy nail art design, we have something for everyone.</p>
+        <p>Visit us today and let us help you achieve the perfect nails!</p>
     </div>
+</section>
+
+<div class="cards">
+    <section class="card-info" id="more-info">
+        <div class="card-img">
+            <img src="{{ asset('img/acrilicas.png') }}" alt="Foto de uñas acrílicas"/>
+        </div>
+        <div class="card-text">
+            <h2 class="card-title"><span>ACRILICS</span> <span>NAILS</span></h2>
+            <h3 class="card-subtitle">THE STYLES</h3>
+            <p>Acrylic nails are a popular choice for those looking to enhance the appearance of their natural nails. 
+                They are made by applying a mixture of liquid monomer and powder polymer to the natural nail, which hardens to create a durable and long-lasting extension.</p>
+            <a href="#" class="btn-secundario">Price</a>
+        </div>
+    </section>
+
+    <section class="card-info" id="more-info">
+        <div class="card-img">
+            <img src="{{ asset('img/acrilicas.png') }}" alt="Foto de uñas acrílicas"/>
+        </div>
+        <div class="card-text">
+            <h2 class="card-title"><span>ACRILICS</span> <span>NAILS</span></h2>
+            <h3 class="card-subtitle">THE STYLES</h3>
+            <p>Acrylic nails are a popular choice for those looking to enhance the appearance of their natural nails. 
+                They are made by applying a mixture of liquid monomer and powder polymer to the natural nail, which hardens to create a durable and long-lasting extension.</p>
+            <a href="#" class="btn-secundario">Price</a>
+        </div>
+    </section>
+
+    <section class="card-info" id="more-info">
+        <div class="card-img">
+            <img src="{{ asset('img/acrilicas.png') }}" alt="Foto de uñas acrílicas"/>
+        </div>
+        <div class="card-text">
+            <h2 class="card-title"><span>ACRILICS</span> <span>NAILS</span></h2>
+            <h3 class="card-subtitle">THE STYLES</h3>
+            <p>Acrylic nails are a popular choice for those looking to enhance the appearance of their natural nails. 
+                They are made by applying a mixture of liquid monomer and powder polymer to the natural nail, which hardens to create a durable and long-lasting extension.</p>
+            <a href="#" class="btn-secundario">Price</a>
+        </div>
+    </section>
+    
+    <section class="card-info" id="more-info">
+        <div class="card-img">
+            <img src="{{ asset('img/acrilicas.png') }}" alt="Foto de uñas acrílicas"/>
+        </div>
+        <div class="card-text">
+            <h2 class="card-title"><span>ACRILICS</span> <span>NAILS</span></h2>
+            <h3 class="card-subtitle">THE STYLES</h3>
+            <p>Acrylic nails are a popular choice for those looking to enhance the appearance of their natural nails. 
+                They are made by applying a mixture of liquid monomer and powder polymer to the natural nail, which hardens to create a durable and long-lasting extension.</p>
+            <a href="#" class="btn-secundario">Price</a>
+        </div>
+    </section>
 </div>
